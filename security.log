@@ -1,0 +1,22 @@
+2025-10-04 18:11:45,221 - __main__ - INFO - Production database created
+2025-10-04 18:11:45,495 - __main__ - ERROR - Database setup failed: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "Users_login_prod" does not exist
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-04 18:11:45,839 - __main__ - INFO - Starting Production User Authentication API on https://localhost:8003
+2025-10-04 18:12:06,245 - __main__ - ERROR - Database setup failed: (psycopg2.errors.DuplicateDatabase) database "users_login_prod" already exists
+
+[SQL: CREATE DATABASE Users_login_prod]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-04 18:12:06,352 - __main__ - INFO - Starting Production User Authentication API on https://localhost:8003
+2025-10-04 18:13:41,360 - __main__ - ERROR - Database setup failed: (psycopg2.errors.DuplicateDatabase) database "users_login_prod" already exists
+
+[SQL: CREATE DATABASE Users_login_prod]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-04 18:13:41,475 - __main__ - WARNING - SSL certificates not found. Starting in HTTP mode for development.
+2025-10-04 18:13:41,475 - __main__ - INFO - Starting Production User Authentication API on http://localhost:8003
+2025-10-04 18:15:51,683 - __main__ - ERROR - Failed to log security event: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "Users_login_prod" does not exist
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-04 18:15:51,684 - __main__ - ERROR - Registration error: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "Users_login_prod" does not exist
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
